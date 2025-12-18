@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: smart-library
+
+  data:
+    mongodb:
+      uri: mongodb+srv://sukhdeep690_db_user:LlCRJpxQcwLkpPhX@cluster0.e1iigl8.mongodb.net/smart_library?retryWrites=true&w=majority&appName=Cluster0
+      database: smart_library
+
+server:
+  port: 8080
